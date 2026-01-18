@@ -1,0 +1,879 @@
+{
+	"folders": [
+		{
+			"name": "BlankGitTest",
+			"path": "."
+		},
+		{
+			"name": "UE5",
+			"path": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+		}
+	],
+	"settings": {
+		"typescript.tsc.autoDetect": "off",
+		"npm.autoDetect": "off",
+		"terminal.integrated.env.linux": {
+			"PATH": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64:${env:PATH}",
+			"DOTNET_ROOT": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64",
+			"DOTNET_HOST_PATH": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64/dotnet",
+			"DOTNET_MULTILEVEL_LOOKUP": "0",
+			"DOTNET_ROLL_FORWARD": "LatestMajor"
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"ms-vscode.cpptools",
+			"ms-dotnettools.csharp"
+		]
+	},
+	"tasks": {
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"label": "BlankGitTest Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"Linux",
+					"Debug",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"Linux",
+					"Debug",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"BlankGitTest Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"Linux",
+					"Debug",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"Linux",
+					"DebugGame",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"Linux",
+					"DebugGame",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"BlankGitTest Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"Linux",
+					"DebugGame",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"Linux",
+					"Development",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"Linux",
+					"Development",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"BlankGitTest Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"Linux",
+					"Development",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest Linux Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"Linux",
+					"Test",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest Linux Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"Linux",
+					"Test",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"BlankGitTest Linux Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest Linux Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"Linux",
+					"Test",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest Linux Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"Linux",
+					"Shipping",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest Linux Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"Linux",
+					"Shipping",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"BlankGitTest Linux Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest Linux Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"Linux",
+					"Shipping",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest LinuxArm64 Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"LinuxArm64",
+					"Debug",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest LinuxArm64 Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"LinuxArm64",
+					"Debug",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"BlankGitTest LinuxArm64 Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest LinuxArm64 Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"LinuxArm64",
+					"Debug",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest LinuxArm64 DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest LinuxArm64 DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"BlankGitTest LinuxArm64 DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest LinuxArm64 DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest LinuxArm64 Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"LinuxArm64",
+					"Development",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest LinuxArm64 Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"LinuxArm64",
+					"Development",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"BlankGitTest LinuxArm64 Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest LinuxArm64 Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"LinuxArm64",
+					"Development",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest LinuxArm64 Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"LinuxArm64",
+					"Test",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest LinuxArm64 Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"LinuxArm64",
+					"Test",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"BlankGitTest LinuxArm64 Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest LinuxArm64 Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"LinuxArm64",
+					"Test",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest LinuxArm64 Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"LinuxArm64",
+					"Shipping",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest LinuxArm64 Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"LinuxArm64",
+					"Shipping",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"BlankGitTest LinuxArm64 Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTest LinuxArm64 Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTest",
+					"LinuxArm64",
+					"Shipping",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTestEditor Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTestEditor",
+					"Linux",
+					"Debug",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTestEditor Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTestEditor",
+					"Linux",
+					"Debug",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"BlankGitTestEditor Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTestEditor Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTestEditor",
+					"Linux",
+					"Debug",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTestEditor Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTestEditor",
+					"Linux",
+					"DebugGame",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTestEditor Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTestEditor",
+					"Linux",
+					"DebugGame",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"BlankGitTestEditor Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTestEditor Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTestEditor",
+					"Linux",
+					"DebugGame",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTestEditor Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTestEditor",
+					"Linux",
+					"Development",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTestEditor Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTestEditor",
+					"Linux",
+					"Development",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"BlankGitTestEditor Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			},
+			{
+				"label": "BlankGitTestEditor Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"BlankGitTestEditor",
+					"Linux",
+					"Development",
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+				}
+			}
+		]
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": [
+			{
+				"name": "Launch BlankGitTest (Debug)",
+				"request": "launch",
+				"program": "/home/Linkazen/Documents/Unreal Projects/BlankGitTest/Binaries/Linux/UnrealGame-Linux-Debug",
+				"preLaunchTask": "BlankGitTest Linux Debug Build",
+				"args": [
+				],
+				"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1",
+				"type": "cppdbg",
+				"visualizerFile": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch BlankGitTest (DebugGame)",
+				"request": "launch",
+				"program": "/home/Linkazen/Documents/Unreal Projects/BlankGitTest/Binaries/Linux/UnrealGame-Linux-DebugGame",
+				"preLaunchTask": "BlankGitTest Linux DebugGame Build",
+				"args": [
+				],
+				"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1",
+				"type": "cppdbg",
+				"visualizerFile": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch BlankGitTest (Development)",
+				"request": "launch",
+				"program": "/home/Linkazen/Documents/Unreal Projects/BlankGitTest/Binaries/Linux/UnrealGame",
+				"preLaunchTask": "BlankGitTest Linux Development Build",
+				"args": [
+				],
+				"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1",
+				"type": "cppdbg",
+				"visualizerFile": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch BlankGitTest (Test)",
+				"request": "launch",
+				"program": "/home/Linkazen/Documents/Unreal Projects/BlankGitTest/Binaries/Linux/UnrealGame-Linux-Test",
+				"preLaunchTask": "BlankGitTest Linux Test Build",
+				"args": [
+				],
+				"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1",
+				"type": "cppdbg",
+				"visualizerFile": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch BlankGitTest (Shipping)",
+				"request": "launch",
+				"program": "/home/Linkazen/Documents/Unreal Projects/BlankGitTest/Binaries/Linux/UnrealGame-Linux-Shipping",
+				"preLaunchTask": "BlankGitTest Linux Shipping Build",
+				"args": [
+				],
+				"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1",
+				"type": "cppdbg",
+				"visualizerFile": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch BlankGitTestEditor (Debug)",
+				"request": "launch",
+				"program": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Binaries/Linux/UnrealEditor-Linux-Debug",
+				"preLaunchTask": "BlankGitTestEditor Linux Debug Build",
+				"args": [
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject"
+				],
+				"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1",
+				"type": "cppdbg",
+				"visualizerFile": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch BlankGitTestEditor (DebugGame)",
+				"request": "launch",
+				"program": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Binaries/Linux/UnrealEditor-Linux-DebugGame",
+				"preLaunchTask": "BlankGitTestEditor Linux DebugGame Build",
+				"args": [
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject"
+				],
+				"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1",
+				"type": "cppdbg",
+				"visualizerFile": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch BlankGitTestEditor (Development)",
+				"request": "launch",
+				"program": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Binaries/Linux/UnrealEditor",
+				"preLaunchTask": "BlankGitTestEditor Linux Development Build",
+				"args": [
+					"/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject"
+				],
+				"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1",
+				"type": "cppdbg",
+				"visualizerFile": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Generate Project Files",
+				"type": "coreclr",
+				"request": "launch",
+				"preLaunchTask": "UnrealBuildTool Linux Development Build",
+				"program": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Build/BatchFiles/RunUBT.bat",
+				"args": [
+					"-projectfiles",
+					"-vscode",
+					"-project=/home/Linkazen/Documents/Unreal Projects/BlankGitTest/BlankGitTest.uproject",
+					"-game",
+					"-engine",
+					"-dotnet"
+				],
+				"env": {
+					"PATH": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64:${env:PATH}",
+					"DOTNET_ROOT": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64",
+					"DOTNET_HOST_PATH": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64/dotnet",
+					"DOTNET_MULTILEVEL_LOOKUP": "0",
+					"DOTNET_ROLL_FORWARD": "LatestMajor"
+				},
+				"console": "internalConsole",
+				"internalConsoleOptions": "openOnSessionStart",
+				"stopAtEntry": false,
+				"cwd": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1"
+			}
+		]
+	}
+}

@@ -1,0 +1,26 @@
+[
+	{
+		"file": "/home/Linkazen/Documents/Unreal Projects/BlankGitTest/Source/BlankGitTest/BlankGitTest.Build.cs",
+		"arguments": [
+			"/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/Linkazen/Documents/Unreal Projects/BlankGitTest/.vscode/compileCommands_Default/BlankGitTest.1.rsp"
+		],
+		"directory": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Source"
+	},
+	{
+		"file": "/home/Linkazen/Documents/Unreal Projects/BlankGitTest/Source/BlankGitTest/BlankGitTest.cpp",
+		"arguments": [
+			"/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/Linkazen/Documents/Unreal Projects/BlankGitTest/.vscode/compileCommands_Default/BlankGitTest.1.rsp"
+		],
+		"directory": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Source"
+	},
+	{
+		"file": "/home/Linkazen/Documents/Unreal Projects/BlankGitTest/Source/BlankGitTest/BlankGitTest.h",
+		"arguments": [
+			"/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/Linkazen/Documents/Unreal Projects/BlankGitTest/.vscode/compileCommands_Default/BlankGitTest.1.rsp"
+		],
+		"directory": "/home/Linkazen/Applications/Linux_Unreal_Engine_5.7.1/Engine/Source"
+	}
+]
